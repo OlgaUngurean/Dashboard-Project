@@ -12,3 +12,6 @@
 .projects-grid>div{
     background-color: gray;
 }
+.primary-card{
+    grid-area: 1 / 1 / 3 / 2;
+}
