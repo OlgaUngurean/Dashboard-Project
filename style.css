@@ -39,3 +39,15 @@ a{
     font-weight: medium;
     text-decoration: none;
 }
+.tech-tag-list{
+    display: flex;
+    gap: 10px;
+    margin-bottom: 10px;
+}
+.tech-tag-list > div{
+    background-color: #f3f3f3;
+    color: #49497e;
+    font-size: 0.8rem;
+    border-radius: 5px;
+    padding: 4px 4px;
+}
